@@ -30,7 +30,7 @@ Database connection comes from the env var your config reads. Say how you run Po
 ## Container and deploy
 
 ```bash
-docker build -t [image-name] .
+docker build -t image-name .
 ```
 
 `deploy/` holds the manifests. `postgresql-ephemeral-template.json` is the OpenShift template I used for the database. It's ephemeral: data disappears when the pod restarts. Fine for a capstone, wrong for anything real (that needs a persistent volume or a managed database).
