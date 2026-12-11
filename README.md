@@ -25,7 +25,7 @@ Capstone for IBM's DevOps and Software Engineering certificate on Coursera. The 
 [your actual Makefile targets, e.g. install, lint, test, run]
 ```
 
-Database connection comes from [the env var your config reads]. [Say how you run Postgres locally.]
+Database connection comes from the env var your config reads. Say how you run Postgres locally.
 
 ## Container and deploy
 
