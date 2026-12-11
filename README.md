@@ -37,13 +37,13 @@ docker build -t [image-name] .
 
 ## Pipeline
 
-**GitHub Actions** on every push and PR: [Python version], flake8, tests [with coverage: X%].
+**GitHub Actions** on every push and PR: Python version, flake8, tests with coverage: X%.
 
-**Tekton** (`tekton/`): [list only the stages you built, in order].
+**Tekton** (`tekton/`): list only the stages you built, in order.
 
 ## Notes
 
-[2–3 real things that went wrong or took you time: a failing pipeline run and how you found the cause, a probe or permission problem on the cluster, a test that exposed a bug in your own code.]
+2–3 real things that went wrong or took you time: a failing pipeline run and how you found the cause, a probe or permission problem on the cluster, a test that exposed a bug in your own code.
 
 ## License
 
