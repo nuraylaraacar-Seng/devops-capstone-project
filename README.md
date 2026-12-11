@@ -4,8 +4,7 @@ A REST API for customer accounts (Flask + PostgreSQL) with the delivery pipeline
 
 Capstone for IBM's DevOps and Software Engineering certificate on Coursera. The service is small on purpose. What I cared about was getting it from `git push` to a running deployment with no manual steps.
 
-[paste the status badge from Actions → Create status badge]
-
+paste the status badge from Actions → Create status badge
 ## Endpoints
 
 | Method | Path | Description |
