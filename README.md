@@ -22,7 +22,7 @@ check against service/routes.py: fix paths, status codes, anything missing
 ## Run it locally
 
 ```bash
-[your actual Makefile targets, e.g. install, lint, test, run]
+your actual Makefile targets, e.g. install, lint, test, run
 ```
 
 Database connection comes from the env var your config reads. Say how you run Postgres locally.
