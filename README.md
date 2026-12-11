@@ -17,7 +17,7 @@ Capstone for IBM's DevOps and Software Engineering certificate on Coursera. The 
 | PUT | `/accounts/<id>` | Update an account |
 | DELETE | `/accounts/<id>` | Delete an account |
 
-[check against service/routes.py: fix paths, status codes, anything missing]
+check against service/routes.py: fix paths, status codes, anything missing
 
 ## Run it locally
 
